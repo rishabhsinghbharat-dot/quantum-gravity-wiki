@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the deepest mysteries of quantum gravity, string theory, general relativity, Maxwell's equations, and the fabric of spacetime.">
+  <title>Quantum Gravity Chronicles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Star field background -->
+  <canvas id="starsCanvas"></canvas>
+
+
+  <!-- Main SPA container -->
+  <div id="app"></div>
+
+  <!-- CAPTCHA Overlay (shown on Web Y after beep ends) -->
+  <div id="captchaOverlay" class="captcha-overlay hidden">
+    <div class="captcha-modal">
+      <h2 class="captcha-title">⚛ Spacetime Boundary Verification</h2>
+      <p class="captcha-instruction">Select the <span id="captchaTargetName"></span></p>
+      <div id="captchaRefIcon" class="captcha-ref"></div>
+      <div id="captchaGrid" class="captcha-grid"></div>
+      <div id="captchaResult" class="captcha-result hidden"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
